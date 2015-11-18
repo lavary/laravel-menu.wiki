@@ -1,4 +1,4 @@
-Getting started is simple. To quickly get started, you can create your menu within a middleware. Below you will find a sample middleware that you may use as a starting point.
+To quickly get started, you can create your menu within a middleware. Below you will find a sample middleware that you may use as a starting point.
 
 > **Note:** Don't forget to register this new middleware from within your `app/Http/Kernel.php` file.
 
@@ -35,7 +35,7 @@ class MenuMiddleware
 
 > **Note:** Simply replace `example` with whatever you wish to call your menu.
 
-Caffeinated Menus will automatically register your menu as a view composer (prepending your defined menu slug with `menu_`) that is accessible from all your views. Rendering your menu is simple from within your blade view files:
+From here the package will automatically register your menu as a view composer (prepending your defined menu slug with `menu_`) that is accessible from all your views. Rendering your menu is simple from within your blade view files:
 
 ```php
 {!! $menu_example->asUl() !!}
